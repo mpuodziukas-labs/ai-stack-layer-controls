@@ -1,0 +1,12 @@
+{
+  "hosts": [
+    {
+      "host": "gpu-host-01",
+      "serial": "SERIAL-PLACEHOLDER-0001"
+    },
+    {
+      "host": "gpu-host-02",
+      "serial": "SERIAL-PLACEHOLDER-0001"
+    }
+  ]
+}

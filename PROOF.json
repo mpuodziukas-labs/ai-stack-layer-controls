@@ -1,0 +1,156 @@
+{
+  "matched": 25,
+  "total": 25,
+  "cases": [
+    {
+      "case": "all_pass",
+      "expected": "PPP PPP PPP PPP PPP PPP PPP exit=0",
+      "got": "PPP PPP PPP PPP PPP PPP PPP exit=0",
+      "match": true
+    },
+    {
+      "case": "l1_fail_no_region_duplicate_serial",
+      "expected": "PPP PPP PPP PPP PPP PPP FPF exit=1",
+      "got": "PPP PPP PPP PPP PPP PPP FPF exit=1",
+      "match": true
+    },
+    {
+      "case": "l1_onprem_stale_log_refuse",
+      "expected": "PPP PPP PPP PPP PPP PPP PRP exit=1",
+      "got": "PPP PPP PPP PPP PPP PPP PRP exit=1",
+      "match": true
+    },
+    {
+      "case": "l1_pass_onprem_access_log",
+      "expected": "PPP PPP PPP PPP PPP PPP PPP exit=0",
+      "got": "PPP PPP PPP PPP PPP PPP PPP exit=0",
+      "match": true
+    },
+    {
+      "case": "l1_refuse_stale_cloud_attestation",
+      "expected": "PPP PPP PPP PPP PPP PPP RRP exit=1",
+      "got": "PPP PPP PPP PPP PPP PPP RRP exit=1",
+      "match": true
+    },
+    {
+      "case": "l2_fail_attestation_no_coverage",
+      "expected": "PPP PPP PPP PPP PPP FFF PPP exit=1",
+      "got": "PPP PPP PPP PPP PPP FFF PPP exit=1",
+      "match": true
+    },
+    {
+      "case": "l2_pass_attestation_at_max_age",
+      "expected": "PPP PPP PPP PPP PPP PPP PPP exit=0",
+      "got": "PPP PPP PPP PPP PPP PPP PPP exit=0",
+      "match": true
+    },
+    {
+      "case": "l2_refuse_stale_attestation",
+      "expected": "PPP PPP PPP PPP PPP RRR PPP exit=1",
+      "got": "PPP PPP PPP PPP PPP RRR PPP exit=1",
+      "match": true
+    },
+    {
+      "case": "l2_switch_fail_open_port_shared_vlan",
+      "expected": "PPP PPP PPP PPP PPP FFP PPP exit=1",
+      "got": "PPP PPP PPP PPP PPP FFP PPP exit=1",
+      "match": true
+    },
+    {
+      "case": "l2_switch_pass",
+      "expected": "PPP PPP PPP PPP PPP PPP PPP exit=0",
+      "got": "PPP PPP PPP PPP PPP PPP PPP exit=0",
+      "match": true
+    },
+    {
+      "case": "l3_fail_open_inbound_wildcard_egress_shared_subnet",
+      "expected": "PPP PPP PPP PPP FFF PPP PPP exit=1",
+      "got": "PPP PPP PPP PPP FFF PPP PPP exit=1",
+      "match": true
+    },
+    {
+      "case": "l3_pass_ipv6_private_source",
+      "expected": "PPP PPP PPP PPP PPP PPP PPP exit=0",
+      "got": "PPP PPP PPP PPP PPP PPP PPP exit=0",
+      "match": true
+    },
+    {
+      "case": "l3_refuse_empty_rule_export",
+      "expected": "PPP PPP PPP PPP RPP PPP PPP exit=1",
+      "got": "PPP PPP PPP PPP RPP PPP PPP exit=1",
+      "match": true
+    },
+    {
+      "case": "l4_fail_plaintext_and_undeclared",
+      "expected": "PPP PPP PPP FFP PPP PPP PPP exit=1",
+      "got": "PPP PPP PPP FFP PPP PPP PPP exit=1",
+      "match": true
+    },
+    {
+      "case": "l4_pass_internal_port_80",
+      "expected": "PPP PPP PPP PPP PPP PPP PPP exit=0",
+      "got": "PPP PPP PPP PPP PPP PPP PPP exit=0",
+      "match": true
+    },
+    {
+      "case": "l4_refuse_missing_ports_export",
+      "expected": "PPP PPP PPP RRR PPP PPP PPP exit=1",
+      "got": "PPP PPP PPP RRR PPP PPP PPP exit=1",
+      "match": true
+    },
+    {
+      "case": "l5_fail_fixation_long_ttl_no_mtls_verify",
+      "expected": "PPP PPP FFF PPP PPP PPP PPP exit=1",
+      "got": "PPP PPP FFF PPP PPP PPP PPP exit=1",
+      "match": true
+    },
+    {
+      "case": "l5_pass_at_bounds",
+      "expected": "PPP PPP PPP PPP PPP PPP PPP exit=0",
+      "got": "PPP PPP PPP PPP PPP PPP PPP exit=0",
+      "match": true
+    },
+    {
+      "case": "l5_refuse_single_auth_event",
+      "expected": "PPP PPP PRP PPP PPP PPP PPP exit=1",
+      "got": "PPP PPP PRP PPP PPP PPP PPP exit=1",
+      "match": true
+    },
+    {
+      "case": "l6_fail_weak_tls_open_schema_loose_corpus",
+      "expected": "PPP FFF PPP PPP PPP PPP PPP exit=1",
+      "got": "PPP FFF PPP PPP PPP PPP PPP exit=1",
+      "match": true
+    },
+    {
+      "case": "l6_pass_tls13_only",
+      "expected": "PPP PPP PPP PPP PPP PPP PPP exit=0",
+      "got": "PPP PPP PPP PPP PPP PPP PPP exit=0",
+      "match": true
+    },
+    {
+      "case": "l6_refuse_no_components",
+      "expected": "PPP RRR PPP PPP PPP PPP PPP exit=1",
+      "got": "PPP RRR PPP PPP PPP PPP PPP exit=1",
+      "match": true
+    },
+    {
+      "case": "l7_fail_bypass_noauth_nolimit",
+      "expected": "FFF PPP PPP PPP PPP PPP PPP exit=1",
+      "got": "FFF PPP PPP PPP PPP PPP PPP exit=1",
+      "match": true
+    },
+    {
+      "case": "l7_pass_rate_limit_at_cap",
+      "expected": "PPP PPP PPP PPP PPP PPP PPP exit=0",
+      "got": "PPP PPP PPP PPP PPP PPP PPP exit=0",
+      "match": true
+    },
+    {
+      "case": "l7_refuse_unparseable_api",
+      "expected": "PRR PPP PPP PPP PPP PPP PPP exit=1",
+      "got": "PRR PPP PPP PPP PPP PPP PPP exit=1",
+      "match": true
+    }
+  ]
+}

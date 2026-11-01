@@ -1,0 +1,9 @@
+{
+  "attestation": {
+    "issued_on": "2026-01-15",
+    "max_age_days": 365,
+    "ref": "SYN-PHYS-0001"
+  },
+  "mode": "cloud",
+  "region": ""
+}

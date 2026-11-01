@@ -1,0 +1,5 @@
+{
+  "access_log": "l1_access_log.txt",
+  "hsm": "SYN-HSM-01",
+  "mode": "on-prem"
+}

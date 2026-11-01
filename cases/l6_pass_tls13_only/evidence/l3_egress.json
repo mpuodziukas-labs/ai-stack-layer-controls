@@ -1,0 +1,10 @@
+{
+  "allow_fqdns": [
+    "api.model-provider.example"
+  ],
+  "default": "deny",
+  "private_endpoint": {
+    "private": true,
+    "provider_fqdn": "api.model-provider.example"
+  }
+}

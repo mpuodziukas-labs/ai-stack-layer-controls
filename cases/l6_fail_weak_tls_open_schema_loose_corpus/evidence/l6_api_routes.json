@@ -1,0 +1,13 @@
+{
+  "routes": [
+    {
+      "method": "POST",
+      "path": "/v1/infer",
+      "request_schema": null
+    },
+    {
+      "method": "GET",
+      "path": "/v1/health"
+    }
+  ]
+}

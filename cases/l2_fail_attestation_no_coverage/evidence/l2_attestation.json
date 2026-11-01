@@ -1,0 +1,7 @@
+{
+  "attestation_ref": "",
+  "attested_on": "2026-02-01",
+  "covers": [],
+  "max_age_days": 90,
+  "mode": "provider-managed"
+}

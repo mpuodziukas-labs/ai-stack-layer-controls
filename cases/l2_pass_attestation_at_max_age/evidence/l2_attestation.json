@@ -1,0 +1,10 @@
+{
+  "attestation_ref": "SYN-L2-0001",
+  "attested_on": "2025-12-10",
+  "covers": [
+    "vlan_separation",
+    "gpu_port_security"
+  ],
+  "max_age_days": 90,
+  "mode": "provider-managed"
+}

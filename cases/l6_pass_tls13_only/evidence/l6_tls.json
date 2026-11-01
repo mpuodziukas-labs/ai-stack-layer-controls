@@ -1,0 +1,6 @@
+{
+  "cipher_suites": [
+    "TLS_AES_256_GCM_SHA384"
+  ],
+  "min_version": "1.3"
+}

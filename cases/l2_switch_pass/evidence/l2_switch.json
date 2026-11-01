@@ -1,0 +1,34 @@
+{
+  "exported_on": "2026-03-01",
+  "gpu_ports": [
+    {
+      "host": "gpu-host-01",
+      "mac_allowlist": [],
+      "port": "Eth1/1",
+      "port_security": true
+    },
+    {
+      "host": "gpu-host-02",
+      "mac_allowlist": [
+        "02:00:00:00:00:02"
+      ],
+      "port": "Eth1/2",
+      "port_security": false
+    }
+  ],
+  "max_age_days": 90,
+  "vlans": [
+    {
+      "id": 10,
+      "tier": "training"
+    },
+    {
+      "id": 20,
+      "tier": "inference"
+    },
+    {
+      "id": 30,
+      "tier": "data"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "healthcheck": {
+    "bind": "internal",
+    "port": 9090
+  },
+  "listening": [
+    {
+      "bind": "external",
+      "port": 443,
+      "proto": "tcp"
+    },
+    {
+      "bind": "internal",
+      "port": 8443,
+      "proto": "tcp"
+    },
+    {
+      "bind": "internal",
+      "port": 9090,
+      "proto": "tcp"
+    }
+  ],
+  "tls_termination": {
+    "at": "api-gateway",
+    "declared": true
+  }
+}

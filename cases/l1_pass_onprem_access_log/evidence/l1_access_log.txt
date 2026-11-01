@@ -1,0 +1,2 @@
+2026-03-01 badge-0001 enter hall-1
+2026-03-01 badge-0002 exit hall-1

@@ -1,0 +1,14 @@
+{
+  "idle_timeout_seconds": 600,
+  "mtls": {
+    "enabled": true,
+    "services": [
+      "api-gateway",
+      "inference-svc",
+      "vector-store"
+    ],
+    "verify_client": false
+  },
+  "rotate_on_auth": true,
+  "token_ttl_seconds": 86400
+}

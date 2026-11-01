@@ -1,0 +1,7 @@
+{
+  "auth": {
+    "required": false,
+    "scheme": "bearer"
+  },
+  "rate_limit": null
+}

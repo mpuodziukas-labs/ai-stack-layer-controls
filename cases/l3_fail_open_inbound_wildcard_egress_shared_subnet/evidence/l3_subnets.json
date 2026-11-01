@@ -1,0 +1,7 @@
+{
+  "tiers": {
+    "data": "subnet-infer",
+    "inference": "subnet-infer",
+    "training": "subnet-train"
+  }
+}

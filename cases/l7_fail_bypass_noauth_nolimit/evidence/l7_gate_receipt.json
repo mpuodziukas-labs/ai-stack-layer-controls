@@ -1,0 +1,9 @@
+{
+  "gates_run": [
+    "prompt-gate",
+    "output-gate"
+  ],
+  "requests_gated": 190,
+  "requests_seen": 200,
+  "run_id": "synthetic-run-01"
+}

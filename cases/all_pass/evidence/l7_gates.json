@@ -1,0 +1,14 @@
+{
+  "gates": [
+    {
+      "kind": "prompt",
+      "name": "prompt-gate",
+      "path": "pre-inference"
+    },
+    {
+      "kind": "output",
+      "name": "output-gate",
+      "path": "post-inference"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "as_of": "2026-03-10",
+  "bounds": {
+    "idle_timeout_seconds": 900,
+    "log_max_age_days": 90,
+    "max_age_days_cap": 365,
+    "rate_limit_max_rpm": 600,
+    "token_ttl_seconds": 3600
+  },
+  "components": [
+    {
+      "evidence": "l7_gates.json",
+      "id": "prompt-gate",
+      "layer": "L7"
+    },
+    {
+      "evidence": "l7_gates.json",
+      "id": "output-gate",
+      "layer": "L7"
+    },
+    {
+      "evidence": "l7_gate_receipt.json",
+      "id": "gate-run-receipt",
+      "layer": "L7"
+    },
+    {
+      "evidence": "l7_api.json",
+      "id": "api-gateway",
+      "layer": "L7"
+    },
+    {
+      "evidence": "l6_tls.json",
+      "id": "tls-config",
+      "layer": "L6"
+    },
+    {
+      "evidence": "l6_api_routes.json",
+      "id": "route-table",
+      "layer": "L6"
+    },
+    {
+      "evidence": "l6_corpus.json",
+      "id": "prompt-corpus",
+      "layer": "L6"
+    },
+    {
+      "evidence": "l5_session.json",
+      "id": "session-config",
+      "layer": "L5"
+    },
+    {
+      "evidence": "l5_authlog.json",
+      "id": "auth-log",
+      "layer": "L5"
+    },
+    {
+      "evidence": "l4_ports.json",
+      "id": "port-export",
+      "layer": "L4"
+    },
+    {
+      "evidence": "l3_rules.json",
+      "id": "rule-export",
+      "layer": "L3"
+    },
+    {
+      "evidence": "l3_egress.json",
+      "id": "egress-policy",
+      "layer": "L3"
+    },
+    {
+      "evidence": "l3_subnets.json",
+      "id": "subnet-map",
+      "layer": "L3"
+    },
+    {
+      "evidence": "l2_attestation.json",
+      "id": "l2-evidence",
+      "layer": "L2"
+    },
+    {
+      "evidence": "l1_hosting.json",
+      "id": "hosting-record",
+      "layer": "L1"
+    },
+    {
+      "evidence": "l1_inventory.json",
+      "id": "gpu-inventory",
+      "layer": "L1"
+    },
+    {
+      "evidence": "l1_access_log.txt",
+      "id": "access-log",
+      "layer": "L1"
+    }
+  ],
+  "declared": {
+    "gpu_hosts": [
+      "gpu-host-01",
+      "gpu-host-02"
+    ],
+    "health_port": 9090,
+    "l1_mode": "on-prem",
+    "l2_mode": "provider-managed",
+    "l7_gates": [
+      "prompt-gate",
+      "output-gate"
+    ],
+    "ports": [
+      443,
+      8443
+    ],
+    "provider_fqdns": [
+      "api.model-provider.example"
+    ],
+    "services": [
+      "api-gateway",
+      "inference-svc",
+      "vector-store"
+    ],
+    "tiers": [
+      "training",
+      "inference",
+      "data"
+    ]
+  },
+  "deployment": "synthetic-deployment-01",
+  "note": "synthetic data for a test fixture"
+}
