@@ -1,10 +1,10 @@
 # ai-stack-layer-controls
 
-Proves: an AI system's controls can be checked layer by layer, L7 application down to L1 physical, from recorded evidence alone, and the checker refuses when any evidence is missing, stale, malformed or out of date, and fails when it is contradicted. It does not pin evidence hashes: edited evidence that still meets a check passes. Verify in 60s: `python3 evaluate.py`
+Proves: an AI system's controls can be checked layer by layer, L7 application down to L1 physical, from recorded evidence alone. The checker refuses when evidence is missing, stale or malformed, and fails when evidence contradicts a control. It does not pin evidence hashes: edited evidence that still meets a check passes. Verify in 60s: `python3 evaluate.py`
 
-An offline control-evidence checker for an AI system's whole stack, organised by OSI layer from L7 (application) down to L1 (physical). You give it a manifest that names the components and the recorded evidence exports for each one. It prints a status per layer, a per-check table, a crosswalk to common frameworks, and an optional JSON report with the sha256 of every file it read.
+An offline control-evidence checker for an AI system's whole stack, organized by OSI layer from L7 (application) down to L1 (physical). You give it a manifest that names the components and the recorded evidence exports for each one. It prints a status per layer, a per-check table and a crosswalk to common frameworks. An optional JSON report holds the sha256 of every file it read.
 
-All data in this repository is synthetic. Nothing is fetched, no network is used, the clock is never read (the manifest carries an `as_of` date), and only the Python standard library is needed (Python 3.9 or later).
+All data in this repository is synthetic. No network is used and the clock is never read: the manifest carries an `as_of` date. Only the Python standard library is needed (Python 3.9 or later).
 
 ## Honesty
 
@@ -20,7 +20,7 @@ This is engineering evidence, not legal advice. No certification is claimed. A P
 python3 layers.py cases/all_pass/manifest.json cases/all_pass/evidence --json report.json
 ```
 
-Exit codes: 0 every check passes, 1 any check fails or refuses, 2 the manifest or evidence directory cannot be used at all.
+Exit codes: 0 every check passes, 1 any check fails or refuses, 2 the manifest, the evidence directory or the arguments cannot be used.
 
 ## Fail closed
 
@@ -50,7 +50,7 @@ Three per layer, 21 in all.
 
 ## Crosswalk
 
-Each check maps to NIST AI RMF, OWASP Top 10 for LLM Applications 2025, NIST SP 800-53 Rev 5 control ids, EU AI Act Article 15 and ISO/IEC 42001. The ISO entry is marked as not verified from public text. The table is printed on every run and included in the JSON report.
+Each check maps to NIST AI RMF, OWASP Top 10 for LLM Applications 2025, NIST SP 800-53 Rev 5 control ids, EU AI Act Article 15 and ISO/IEC 42001. The ISO entry is marked as not verified from public text. Every run prints the table, and the JSON report includes it.
 
 ## Prove it
 
