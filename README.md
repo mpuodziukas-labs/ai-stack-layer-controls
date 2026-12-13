@@ -2,6 +2,8 @@
 
 Proves: an AI system's controls can be checked layer by layer, L7 application down to L1 physical, from recorded evidence alone. The checker refuses when evidence is missing, stale or malformed, and fails when evidence contradicts a control. It does not pin evidence hashes: edited evidence that still meets a check passes. Verify in 60s: `python3 evaluate.py`
 
+Requirements: Python 3, pytest.
+
 An offline control-evidence checker for an AI system's whole stack, organized by OSI layer from L7 (application) down to L1 (physical). You give it a manifest that names the components and the recorded evidence exports for each one. It prints a status per layer, a per-check table and a crosswalk to common frameworks. An optional JSON report holds the sha256 of every file it read.
 
 All data in this repository is synthetic. No network is used and the clock is never read: the manifest carries an `as_of` date. Only the Python standard library is needed (Python 3.9 or later).
@@ -59,6 +61,14 @@ bash run.sh
 ```
 
 This runs three steps: `evaluate.py` compares 25 synthetic cases (at least one pass, one fail and one refuse for each layer) against expected results written by hand, then the tests, then `mutants.py`, which changes the checker one spot at a time and requires the tests to fail each time. A good run ends with `cases: 25/25 match` from the first step and `mutants: 39/39 killed` from the last. `PROOF.json` records the case result.
+
+The last line of the first step:
+
+<!-- results:start -->
+```text
+cases: 25/25 match
+```
+<!-- results:end -->
 
 ## Layout
 

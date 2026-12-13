@@ -1,4 +1,7 @@
 # Changelog
 
+## 2026-12-13 | feat: add make targets and spec
+- Makefile with test, mutants, regen and check targets; SPEC.md; README gains a results block regenerated from the evaluator.
+
 ## 2026-11-01 | SHA: b91c0be | fix: bad-input exits, argv usage, README trims
 ## 2026-11-01 | SHA: bed99d5 | feat: ai-stack-layer-controls proof repo
