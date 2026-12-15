@@ -1,6 +1,6 @@
 # ai-stack-layer-controls
 
-Proves: an AI system's controls can be checked layer by layer, L7 application down to L1 physical, from recorded evidence alone. The checker refuses when evidence is missing, stale or malformed, and fails when evidence contradicts a control. It does not pin evidence hashes: edited evidence that still meets a check passes. Verify in 60s: `python3 evaluate.py`
+Shows: an AI system's controls can be checked layer by layer, L7 application down to L1 physical, from recorded evidence alone. The checker refuses when evidence is missing, stale or malformed, and fails when evidence contradicts a control. It does not pin evidence hashes: edited evidence that still meets a check passes. Run it in 60s: `python3 evaluate.py`
 
 Requirements: Python 3, pytest.
 
