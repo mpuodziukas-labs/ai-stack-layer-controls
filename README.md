@@ -12,6 +12,14 @@ All data in this repository is synthetic. No network is used and the clock is ne
 
 The cases are synthetic and were written for this repository. No language model runs in the loop: the checker and the evaluation script import only the Python standard library. The checks and the cases were written together, so the case count that evaluate.py prints is a consistency check, not a claim that the checks generalize. Names, tokens and identifiers in the fixtures are test fixtures, not secrets. Nothing here was run against production data.
 
+## Quickstart
+
+```sh
+make test
+```
+
+`make selftest` runs the planted-bug check: each planted bug must make the tests fail.
+
 ## Limitations
 
 This is engineering evidence, not legal advice. No certification is claimed. A PASS means the recorded export meets the check, nothing more: the tool does not test a live system. The framework mappings are the author's reading, not an auditor's opinion. SP 800-53 Rev 5 ids are control ids only; text not verified from primary source in this repo. `SOURCES.md` lists what was fetched and what was not.
