@@ -1,0 +1,4 @@
+framework	control_id	gate	title
+NIST-800-53r5	CA-2	oracle	Control Assessments
+NIST-AI-RMF	MEASURE 2.7	oracle	AI systems evaluated for trustworthy characteristics
+NIST-800-53r5	SA-11	mutants	Developer Testing and Evaluation
